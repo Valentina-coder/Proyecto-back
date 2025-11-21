@@ -1,4 +1,4 @@
-import { Test, TestingModule } from '@nestjs/testing';
+import { Test, TestingModule } from 'src/node_modules/@nestjs/testing';
 import { UsersController } from './users.controller';
 import { UsersService } from './users.service';
 
